@@ -9887,21 +9887,6 @@
   dependencies:
     "@babel/runtime" "^7.11.2"
 
-"react-fast-compare@^2.0.2":
-  "integrity" "sha512-suNP+J1VU1MWFKcyt7RtjiSWUjvidmQSlqu+eHslq+342xCbGTYmC0mEhPCOHxlW0CywylOC1u2DFAT+bv4dBw=="
-  "resolved" "https://registry.npmmirror.com/react-fast-compare/-/react-fast-compare-2.0.4.tgz"
-  "version" "2.0.4"
-
-"react-helmet@^5.2.1":
-  "integrity" "sha512-CnwD822LU8NDBnjCpZ4ySh8L6HYyngViTZLfBBb3NjtrpN8m49clH8hidHouq20I51Y6TpCTISCBbqiY5GamwA=="
-  "resolved" "https://registry.npmmirror.com/react-helmet/-/react-helmet-5.2.1.tgz"
-  "version" "5.2.1"
-  dependencies:
-    "object-assign" "^4.1.1"
-    "prop-types" "^15.5.4"
-    "react-fast-compare" "^2.0.2"
-    "react-side-effect" "^1.1.0"
-
 "react-is@^16.12.0", "react-is@^16.13.1", "react-is@^16.6.0", "react-is@^16.7.0":
   "integrity" "sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ=="
   "resolved" "https://registry.npmmirror.com/react-is/-/react-is-16.13.1.tgz"
@@ -9983,13 +9968,6 @@
     "react-is" "^16.6.0"
     "tiny-invariant" "^1.0.2"
     "tiny-warning" "^1.0.0"
-
-"react-side-effect@^1.1.0":
-  "integrity" "sha512-v1ht1aHg5k/thv56DRcjw+WtojuuDHFUgGfc+bFHOWsF4ZK6C2V57DO0Or0GPsg6+LSTE0M6Ry/gfzhzSwbc5w=="
-  "resolved" "https://registry.npmmirror.com/react-side-effect/-/react-side-effect-1.2.0.tgz"
-  "version" "1.2.0"
-  dependencies:
-    "shallowequal" "^1.0.1"
 
 "react-universal-interface@^0.6.2":
   "integrity" "sha512-dg8yXdcQmvgR13RIlZbTRQOoUrDciFVoSBZILwjE2LFISxZZ8loVJKAkuzswl5js8BHda79bIb2b84ehU8IjXw=="
@@ -10760,7 +10738,7 @@
     "kind-of" "^5.0.0"
     "mixin-object" "^2.0.1"
 
-"shallowequal@^1.0.1", "shallowequal@^1.1.0":
+"shallowequal@^1.1.0":
   "integrity" "sha512-y0m1JoUZSlPAjXVtPPW70aZWfIL/dSP7AFkRnniLCrK/8MDKog3TySTBmckD+RObVxH0v4Tox67+F14PdED2oQ=="
   "resolved" "https://registry.npmmirror.com/shallowequal/-/shallowequal-1.1.0.tgz"
   "version" "1.1.0"
