@@ -50,33 +50,6 @@ def getFutureDepthBySymbol(symbol,limit):
 
 
 
-def getOKExFutureDepthBySymbol(symbol):
-    response = {}
-    instId = ""
-    if symbol=="BTCUSDT":
-        instId = "BTC-USDT-SWAP"
-    if symbol=="ETHUSDT":
-        instId = "ETH-USDT-SWAP"
-    price = 0
-    try:
-        url = "https://www.okx.com/api/v5/market/books?instId="+instId
-        response = requests.request("GET", url,timeout=(0.5,0.5)).json()
-        price = (float(response["data"][0]["asks"][0][0]) +float(response["data"][0]["bids"][0][0]))/2
-    except Exception as e:
-        try:
-            url = "https://www.okx.com/api/v5/market/books?instId="+instId
-            response = requests.request("GET", url,timeout=(0.5,0.5)).json()
-            price = (float(response["data"][0]["asks"][0][0]) +float(response["data"][0]["bids"][0][0]))/2
-        except Exception as e:
-            try:
-                url = "https://www.okx.com/api/v5/market/books?instId="+instId
-                response = requests.request("GET", url,timeout=(0.5,0.5)).json()
-                price = (float(response["data"][0]["asks"][0][0]) +float(response["data"][0]["bids"][0][0]))/2
-            except Exception as e:
-                print(e)
-    return price
-
-
 ORDER_ID_INDEX  = random.randint(1,100000)
 
 
